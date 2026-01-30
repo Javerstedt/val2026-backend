@@ -1,0 +1,12 @@
+{
+  "name": "val2026-backend",
+  "version": "1.0.0",
+  "description": "Backend for Val2026 article analyzer with rate limiting",
+  "main": "api/analyze.js",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "keywords": ["vercel", "serverless", "anthropic", "rate-limiting"],
+  "author": "Johan Averstedt",
+  "license": "MIT"
+}
